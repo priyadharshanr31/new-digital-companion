@@ -16,8 +16,7 @@ class PostgreSQLService:
     
     def __init__(self, connection_string: str = None):
         self.connection_string = connection_string or os.getenv(
-            'DATABASE_URL', 
-            'postgresql://dc_user:dc_secure_2024@localhost:5433/digital_companion'
+            "your key here"
         )
         self.pool = None
     

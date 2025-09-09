@@ -195,5 +195,5 @@ GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO dc_user;
 
 -- Set up automatic vacuum and analyze for performance
 ALTER TABLE users SET (autovacuum_vacuum_scale_factor = 0.1);
-ALTER TABLE student_activities SET (autovacuum_vacuum_scale_factor = 0.05);
+--ALTER TABLE student_activities SET (autovacuum_vacuum_scale_factor = 0.05);
 ALTER TABLE documents SET (autovacuum_vacuum_scale_factor = 0.1);

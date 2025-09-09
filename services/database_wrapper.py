@@ -11,6 +11,7 @@ from models.activity import StudentActivity, ActivityType, LearningSession, Prog
 class DatabaseWrapper:
     """Synchronous wrapper around PostgreSQL service for backward compatibility"""
     
+    
     def __init__(self):
         self.pg_service = PostgreSQLService()
         self.loop = None
